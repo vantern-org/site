@@ -1,5 +1,4 @@
-import './comingSoon.css'
-import logo from './logoBanner.svg'
+const logo = '/logoBanner.svg'
 import { Nav } from "~/components/nav/nav";
 
 export default function ComingSoon() {
